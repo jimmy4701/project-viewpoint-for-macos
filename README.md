@@ -1,5 +1,7 @@
 # Project Viewpoint on Apple Silicon Macs (Project Zomboid 42.22)
 
+> 🇫🇷 Vous préférez une version Française ? [README.fr.md](README.fr.md)
+
 A step-by-step guide to running **Project Viewpoint** (first-person mode) for **Project Zomboid Build 42.22** on an **Apple Silicon Mac** (M1 or newer).
 
 > This guide only explains how to combine existing Steam Workshop mods. It does not include or redistribute any mod files. All credit goes to the mod authors listed in [Credits](#credits).
